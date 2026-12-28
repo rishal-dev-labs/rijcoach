@@ -42,7 +42,7 @@ Requirements: Python 3.11+, [ffmpeg](https://ffmpeg.org), [Ollama](https://ollam
 ollama pull qwen2.5vl:7b
 
 # 2. Install Rijcoach
-git clone https://github.com/devrishal-organisation/rijcoach.git
+git clone https://github.com/rishal-dev-labs/rijcoach.git
 cd rijcoach
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
